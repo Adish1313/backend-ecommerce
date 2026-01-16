@@ -32,7 +32,7 @@ import { PaymentsModule } from "./api/payments/payments.module";
     ]),
     DatabaseModule,
     // AuthModule, // Removed to avoid conflict with EcommerceAuthModule
-    RabbitMqModule,
+    // RabbitMqModule,
     RedisModules,
     // E-commerce modules
     EcommerceAuthModule,
@@ -54,4 +54,4 @@ import { PaymentsModule } from "./api/payments/payments.module";
   ],
   controllers: [],
 })
-export class AppModule {}
+export class AppModule { }
